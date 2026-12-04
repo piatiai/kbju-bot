@@ -1,0 +1,5 @@
+.env
+bot.log
+kbju-bot
+*.sw?
+*.db
